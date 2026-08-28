@@ -4,8 +4,8 @@ import { Page, Attribute, AttributeType, Config, Trigger } from './utils/config'
 
 const DASHIBASE_CONFIG:Config = {
   name: "My Dashboard",
-  supabase_url: "https://YOUR_SUPABASE_URL.supabase.co",
-  supabase_anon_key: "YOUR_SUPABASE_ANON_KEY",
+  supabase_url: "https://supabase.dese.datacosmos.com.br",
+  supabase_anon_key: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.ewogICJyb2xlIjogImFub24iLAogICJpc3MiOiAic3VwYWJhc2UiLAogICJpYXQiOiAxNjk4NDYyMDAwLAogICJleHAiOiAxODU2MzE0ODAwCn0.tBrpE_JeviVRdGg27uBB9HjduBDzIRgSr-DOtuf8MrI",
   pages: [
     {
       name: "My Page",
